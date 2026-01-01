@@ -5,5 +5,5 @@ def subtotal(items):
     return sum(price * qty for price, qty in items)
 
 
-def total(items):
-    return round(subtotal(items) * (1 + TAX_RATE), 2)
+def total(items, discount=0):
+    return round((subtotal(items) - discount) * (1 + TAX_RATE), 2)
