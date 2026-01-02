@@ -6,4 +6,4 @@ def subtotal(items):
 
 
 def total(items):
-    return round(subtotal(items) * (1 + TAX_RATE), 2)
+    return round(subtotal(items) * (1 - TAX_RATE), 2)
