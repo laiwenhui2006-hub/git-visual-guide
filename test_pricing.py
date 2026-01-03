@@ -13,3 +13,7 @@ class PricingTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class EpisodeEightFailure(unittest.TestCase):
+    def test_demonstration(self):
+        self.assertEqual(1, 2)
