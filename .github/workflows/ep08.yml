@@ -1,0 +1,12 @@
+name: ep08 tests
+on:
+  push:
+    branches: ['ep08/**']
+  pull_request:
+    branches: ['ep08/main']
+jobs:
+  ep08-unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest
